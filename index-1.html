@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card Collection</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --border: #334155;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --green: #4ade80;
+    --blue: #3b82f6;
+    --gold: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+  nav {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  nav .logo { font-weight: 700; font-size: 1.1rem; }
+  nav a { color: var(--muted); text-decoration: none; padding: 0.4rem 0.6rem; border-radius: 6px; }
+  nav a.active, nav a:hover { color: var(--text); background: #334155; }
+  .page { display: none; max-width: 1200px; margin: 0 auto; padding: 1.5rem; }
+  .page.active { display: block; }
+  .total-hero { text-align: center; padding: 2rem 1rem; }
+  .total-hero .value { font-size: 3.5rem; font-weight: 800; color: var(--green); margin: 0.25rem 0; }
+  .total-hero .count { color: var(--muted); }
+  .top-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+  .top-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+  .top-card.rank1 { border-color: var(--gold); }
+  .top-card.rank2 { border-color: #94a3b8; }
+  .top-card.rank3 { border-color: #b45309; }
+  .top-card .rank { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .top-card h3 { margin: 0.25rem 0; font-size: 1.15rem; }
+  .top-card .val { font-size: 1.6rem; font-weight: 700; color: var(--green); }
+  .top-card .meta { color: var(--muted); font-size: 0.85rem; margin-top: 0.3rem; }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .filters input, .filters select {
+    padding: 0.55rem 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #475569;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.9rem;
+  }
+  .filters input[type="text"] { flex: 1; min-width: 180px; }
+  button {
+    padding: 0.55rem 1rem;
+    border-radius: 8px;
+    border: none;
+    background: var(--blue);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button.secondary { background: #475569; }
+  button.danger { background: #ef4444; }
+  button.small { padding: 0.3rem 0.6rem; font-size: 0.8rem; }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .card-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+  .card-item .player { font-weight: 700; font-size: 1.05rem; }
+  .card-item .set { color: var(--muted); font-size: 0.85rem; }
+  .card-item .value { font-size: 1.3rem; font-weight: 700; color: var(--green); margin-top: 0.25rem; }
+  .card-item .actions { margin-top: 0.5rem; display: flex; gap: 0.4rem; }
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+  .stat-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; text-align: center; }
+  .stat-box .num { font-size: 1.8rem; font-weight: 700; color: var(--green); }
+  .stat-box .label { color: var(--muted); font-size: 0.85rem; }
+  .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.75); align-items: center; justify-content: center; z-index: 100; }
+  .modal.show { display: flex; }
+  .modal-content { background: var(--surface); padding: 1.5rem; border-radius: 12px; width: 92%; max-width: 440px; border: 1px solid var(--border); }
+  .form-group { margin-bottom: 0.8rem; }
+  .form-group label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 0.25rem; }
+  .form-group input { width: 100%; padding: 0.5rem; border-radius: 6px; border: 1px solid #475569; background: var(--bg); color: var(--text); }
+  .empty { text-align: center; color: var(--muted); padding: 3rem; }
+  .sort-info { color: var(--muted); font-size: 0.85rem; margin-bottom: 0.5rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Card Vault</div>
+  <a href="#" data-page="home" class="active">Home</a>
+  <a href="#" data-page="collection">Collection</a>
+  <a href="#" data-page="stats">Stats</a>
+  <span style="flex:1"></span>
+  <button onclick="openAdd()">+ Add</button>
+</nav>
+
+<div id="home" class="page active">
+  <div class="total-hero">
+    <div class="count" id="homeCount">0 cards</div>
+    <div class="value" id="homeTotal">$0</div>
+    <div style="color:var(--muted)">Total Collection Value</div>
+  </div>
+  <h2 style="margin:1.5rem 0 0.5rem">Top 3 Cards</h2>
+  <div class="top-grid" id="topCards"></div>
+</div>
+
+<div id="collection" class="page">
+  <h2 style="margin-top:0">Collection</h2>
+  <div class="filters">
+    <input type="text" id="search" placeholder="Search player, set, team, type..." oninput="renderCollection()">
+    <select id="filterSet" onchange="renderCollection()"><option value="">All Sets</option></select>
+    <select id="filterType" onchange="renderCollection()"><option value="">All Types</option></select>
+    <select id="sortBy" onchange="renderCollection()">
+      <option value="value-desc">Value ↓</option>
+      <option value="value-asc">Value ↑</option>
+      <option value="player">Player A-Z</option>
+      <option value="set">Set</option>
+    </select>
+    <button class="secondary" onclick="resetFilters()">Reset</button>
+  </div>
+  <div class="sort-info" id="resultCount"></div>
+  <div class="cards-grid" id="cardGrid"></div>
+</div>
+
+<div id="stats" class="page">
+  <h2 style="margin-top:0">Collection Stats</h2>
+  <div class="stats-grid" id="statsGrid"></div>
+</div>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h3 id="modalTitle">Add Card</h3>
+    <div class="form-group"><label>Player</label><input id="fPlayer"></div>
+    <div class="form-group"><label>Set / Year</label><input id="fSet"></div>
+    <div class="form-group"><label>Card #</label><input id="fNumber"></div>
+    <div class="form-group"><label>Type / Parallel</label><input id="fType"></div>
+    <div class="form-group"><label>Team</label><input id="fTeam"></div>
+    <div class="form-group"><label>Value ($)</label><input id="fValue" type="number" step="0.01"></div>
+    <div style="display:flex;gap:0.5rem;margin-top:1rem">
+      <button onclick="saveCard()">Save</button>
+      <button class="secondary" onclick="closeModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEY = 'cardCollection_v2';
+let cards = [];
+let editingId = null;
+
+async function init() {
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved) {
+    cards = JSON.parse(saved);
+  } else {
+    try {
+      const res = await fetch('cards.json');
+      cards = await res.json();
+    } catch (e) {
+      cards = [];
+    }
+    // Ensure every card has an id
+    cards.forEach((c, i) => { if (!c.id) c.id = 'c' + Date.now() + i; });
+    save();
+  }
+  populateFilters();
+  renderAll();
+}
+
+function save() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(cards));
+}
+
+function total() {
+  return cards.reduce((s, c) => s + (Number(c.value) || 0), 0);
+}
+
+function money(n) {
+  return '$' + Number(n || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function renderAll() {
+  renderHome();
+  renderCollection();
+  renderStats();
+}
+
+function renderHome() {
+  document.getElementById('homeTotal').textContent = money(total());
+  document.getElementById('homeCount').textContent = cards.length + ' cards';
+  const top = [...cards].sort((a, b) => (b.value || 0) - (a.value || 0)).slice(0, 3);
+  const el = document.getElementById('topCards');
+  if (!top.length) {
+    el.innerHTML = '<div class="empty">No cards yet</div>';
+    return;
+  }
+  el.innerHTML = top.map((c, i) => `
+    <div class="top-card rank${i+1}">
+      <div class="rank">#${i+1}</div>
+      <h3>${esc(c.player)}</h3>
+      <div class="val">${money(c.value)}</div>
+      <div class="meta">${esc(c.set || '')} · ${esc(c.type || '')}</div>
+      <div class="meta">${esc(c.team || '')}</div>
+    </div>
+  `).join('');
+}
+
+function populateFilters() {
+  const sets = [...new Set(cards.map(c => c.set).filter(Boolean))].sort();
+  const types = [...new Set(cards.map(c => c.type).filter(Boolean))].sort();
+  document.getElementById('filterSet').innerHTML = '<option value="">All Sets</option>' + sets.map(s => `<option>${esc(s)}</option>`).join('');
+  document.getElementById('filterType').innerHTML = '<option value="">All Types</option>' + types.map(t => `<option>${esc(t)}</option>`).join('');
+}
+
+function getFiltered() {
+  const q = document.getElementById('search').value.toLowerCase();
+  const setF = document.getElementById('filterSet').value;
+  const typeF = document.getElementById('filterType').value;
+  const sort = document.getElementById('sortBy').value;
+
+  let list = cards.filter(c => {
+    if (setF && c.set !== setF) return false;
+    if (typeF && c.type !== typeF) return false;
+    if (q) {
+      const blob = `${c.player} ${c.set} ${c.team} ${c.type} ${c.number}`.toLowerCase();
+      if (!blob.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (sort === 'value-desc') list.sort((a, b) => (b.value || 0) - (a.value || 0));
+  else if (sort === 'value-asc') list.sort((a, b) => (a.value || 0) - (b.value || 0));
+  else if (sort === 'player') list.sort((a, b) => (a.player || '').localeCompare(b.player || ''));
+  else if (sort === 'set') list.sort((a, b) => (a.set || '').localeCompare(b.set || ''));
+
+  return list;
+}
+
+function renderCollection() {
+  const list = getFiltered();
+  document.getElementById('resultCount').textContent = `Showing ${list.length} of ${cards.length} cards`;
+  const grid = document.getElementById('cardGrid');
+  if (!list.length) {
+    grid.innerHTML = '<div class="empty">No cards match your filters</div>';
+    return;
+  }
+  grid.innerHTML = list.map(c => `
+    <div class="card-item">
+      <div class="player">${esc(c.player)}</div>
+      <div class="set">${esc(c.set || '')} ${c.number ? '#' + esc(c.number) : ''}</div>
+      <div class="set">${esc(c.type || '')} · ${esc(c.team || '')}</div>
+      <div class="value">${money(c.value)}</div>
+      <div class="actions">
+        <button class="small" onclick="editCard('${c.id}')">Edit</button>
+        <button class="small danger" onclick="deleteCard('${c.id}')">Delete</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderStats() {
+  const bySet = {};
+  const byType = {};
+  cards.forEach(c => {
+    bySet[c.set || 'Unknown'] = (bySet[c.set || 'Unknown'] || 0) + 1;
+    byType[c.type || 'Unknown'] = (byType[c.type || 'Unknown'] || 0) + 1;
+  });
+  const topSets = Object.entries(bySet).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const topTypes = Object.entries(byType).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const avg = cards.length ? total() / cards.length : 0;
+
+  document.getElementById('statsGrid').innerHTML = `
+    <div class="stat-box"><div class="num">${cards.length}</div><div class="label">Total Cards</div></div>
+    <div class="stat-box"><div class="num">${money(total())}</div><div class="label">Total Value</div></div>
+    <div class="stat-box"><div class="num">${money(avg)}</div><div class="label">Avg Value</div></div>
+    <div class="stat-box"><div class="num">${topSets[0] ? topSets[0][1] : 0}</div><div class="label">Most in One Set</div></div>
+    <div class="stat-box" style="grid-column:1/-1">
+      <div style="text-align:left;font-size:0.9rem">
+        <strong>Top Sets:</strong><br>
+        ${topSets.map(([s, n]) => `${esc(s)} — ${n}`).join('<br>')}
+      </div>
+    </div>
+  `;
+}
+
+function openAdd() {
+  editingId = null;
+  document.getElementById('modalTitle').textContent = 'Add Card';
+  ['fPlayer','fSet','fNumber','fType','fTeam','fValue'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('modal').classList.add('show');
+}
+
+function editCard(id) {
+  const c = cards.find(x => x.id === id);
+  if (!c) return;
+  editingId = id;
+  document.getElementById('modalTitle').textContent = 'Edit Card';
+  document.getElementById('fPlayer').value = c.player || '';
+  document.getElementById('fSet').value = c.set || '';
+  document.getElementById('fNumber').value = c.number || '';
+  document.getElementById('fType').value = c.type || '';
+  document.getElementById('fTeam').value = c.team || '';
+  document.getElementById('fValue').value = c.value || '';
+  document.getElementById('modal').classList.add('show');
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.remove('show');
+}
+
+function saveCard() {
+  const data = {
+    player: document.getElementById('fPlayer').value.trim(),
+    set: document.getElementById('fSet').value.trim(),
+    number: document.getElementById('fNumber').value.trim(),
+    type: document.getElementById('fType').value.trim(),
+    team: document.getElementById('fTeam').value.trim(),
+    value: parseFloat(document.getElementById('fValue').value) || 0
+  };
+  if (!data.player) return alert('Player name required');
+
+  if (editingId) {
+    const idx = cards.findIndex(c => c.id === editingId);
+    if (idx >= 0) cards[idx] = { ...cards[idx], ...data };
+  } else {
+    data.id = 'c' + Date.now();
+    cards.push(data);
+  }
+  save();
+  populateFilters();
+  renderAll();
+  closeModal();
+}
+
+function deleteCard(id) {
+  if (!confirm('Delete this card?')) return;
+  cards = cards.filter(c => c.id !== id);
+  save();
+  populateFilters();
+  renderAll();
+}
+
+function resetFilters() {
+  document.getElementById('search').value = '';
+  document.getElementById('filterSet').value = '';
+  document.getElementById('filterType').value = '';
+  document.getElementById('sortBy').value = 'value-desc';
+  renderCollection();
+}
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, m => ({'&':'&','<':'<','>':'>','"':'"',"'":'&#39;'}[m]));
+}
+
+// Navigation
+document.querySelectorAll('nav a').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelectorAll('nav a').forEach(x => x.classList.remove('active'));
+    a.classList.add('active');
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(a.dataset.page).classList.add('active');
+  });
+});
+
+init();
+</script>
+</body>
+</html>

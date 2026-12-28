@@ -1,0 +1,866 @@
+[
+  {
+    "player": "Mike Conley",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "110",
+    "type": "Base",
+    "team": "Minnesota Timberwolves",
+    "value": 1.25
+  },
+  {
+    "player": "Dailyn Swain",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "225",
+    "type": "Base RC",
+    "team": "Chicago Bulls",
+    "value": 1.75
+  },
+  {
+    "player": "Yaxel Lendeborg",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "222",
+    "type": "Base RC",
+    "team": "Golden State Warriors",
+    "value": 2.25
+  },
+  {
+    "player": "Keaton Wagler",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "215",
+    "type": "Base RC",
+    "team": "Los Angeles Clippers",
+    "value": 2.0
+  },
+  {
+    "player": "Sergio de Larrea",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "235",
+    "type": "Base RC",
+    "team": "Dallas Mavericks",
+    "value": 1.75
+  },
+  {
+    "player": "Isaiah Evans",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "243",
+    "type": "Base RC",
+    "team": "Minnesota Timberwolves",
+    "value": 1.5
+  },
+  {
+    "player": "Joshua Jefferson",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "238",
+    "type": "Base RC",
+    "team": "Brooklyn Nets",
+    "value": 1.6
+  },
+  {
+    "player": "Bennett Stirtz",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "226",
+    "type": "Base RC",
+    "team": "Oklahoma City Thunder",
+    "value": 1.75
+  },
+  {
+    "player": "Labaron Philon Jr.",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "232",
+    "type": "Base RC",
+    "team": "Philadelphia 76ers",
+    "value": 2.5
+  },
+  {
+    "player": "Jalen Brunson",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "295",
+    "type": "All-Star 2026",
+    "team": "New York Knicks",
+    "value": 2.0
+  },
+  {
+    "player": "Alperen Sengun",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "283",
+    "type": "All-Star 2026",
+    "team": "Houston Rockets",
+    "value": 2.5
+  },
+  {
+    "player": "Victor Wembanyama",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "266",
+    "type": "Highlights",
+    "team": "San Antonio Spurs",
+    "value": 3.5
+  },
+  {
+    "player": "Brayden Burries",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "TII-29",
+    "type": "There It Is RC",
+    "team": "Milwaukee Bucks",
+    "value": 4.0
+  },
+  {
+    "player": "Dennis Schr\u00f6der",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "179",
+    "type": "Base",
+    "team": "Cleveland Cavaliers",
+    "value": 1.25
+  },
+  {
+    "player": "Luka Don\u010di\u0107",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "269",
+    "type": "Highlights",
+    "team": "Los Angeles Lakers",
+    "value": 2.25
+  },
+  {
+    "player": "Keaton Wagler",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "NTN-25",
+    "type": "Net 2 Net RC",
+    "team": "Los Angeles Clippers",
+    "value": 3.0
+  },
+  {
+    "player": "Paolo Banchero",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "NTN-13",
+    "type": "Net 2 Net",
+    "team": "Orlando Magic",
+    "value": 1.5
+  },
+  {
+    "player": "Tyrese Haliburton",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "TII-19",
+    "type": "There It Is",
+    "team": "Indiana Pacers",
+    "value": 2.5
+  },
+  {
+    "player": "Jarace Walker",
+    "set": "2026-27 Topps NBA Hoops",
+    "number": "97",
+    "type": "Base",
+    "team": "Indiana Pacers",
+    "value": 1.25
+  },
+  {
+    "player": "Lathan Ransom",
+    "set": "2026 Topps Heritage",
+    "number": null,
+    "type": "Base",
+    "team": "Carolina Panthers",
+    "value": 1.5
+  },
+  {
+    "player": "Kenneth Walker III",
+    "set": "2026 Topps Heritage",
+    "number": "78",
+    "type": "Base",
+    "team": "Kansas City Chiefs",
+    "value": 2.25
+  },
+  {
+    "player": "Mason Graham",
+    "set": "2025 Topps Chrome",
+    "number": "302",
+    "type": "Base RC",
+    "team": "Cleveland Browns",
+    "value": 1.7
+  },
+  {
+    "player": "Malik Willis",
+    "set": "2026 Topps Heritage",
+    "number": null,
+    "type": "Base",
+    "team": "Miami Dolphins",
+    "value": 1.5
+  },
+  {
+    "player": "Philadelphia Eagles",
+    "set": "2026 Topps Heritage",
+    "number": "376",
+    "type": "Team Card",
+    "team": "Philadelphia Eagles",
+    "value": 1.25
+  },
+  {
+    "player": "Cam Little",
+    "set": "2025 Topps Heritage",
+    "number": null,
+    "type": "Record Breaker",
+    "team": "Jacksonville Jaguars",
+    "value": 2.0
+  },
+  {
+    "player": "Isaiah Bond",
+    "set": "2026 Topps Heritage",
+    "number": "113",
+    "type": "Base",
+    "team": "Cleveland Browns",
+    "value": 1.25
+  },
+  {
+    "player": "New York Jets",
+    "set": "2026 Topps Heritage",
+    "number": "375",
+    "type": "Team Card",
+    "team": "New York Jets",
+    "value": 1.25
+  },
+  {
+    "player": "Jacob Misiorowski",
+    "set": "2026 Topps Chrome",
+    "number": "USC15 / #196",
+    "type": "Base RC",
+    "team": "Milwaukee Brewers",
+    "value": 3.8
+  },
+  {
+    "player": "Deion Burks",
+    "set": "2026 Topps Heritage",
+    "number": "301",
+    "type": "Base RC",
+    "team": "Indianapolis Colts",
+    "value": 1.75
+  },
+  {
+    "player": "Pete Crow-Armstrong",
+    "set": "2026 Topps Chrome",
+    "number": "DI-1",
+    "type": "Diamond Insert",
+    "team": "Chicago Cubs",
+    "value": 8.0
+  },
+  {
+    "player": "Travis Bazzana",
+    "set": "2026 Topps Chrome",
+    "number": "USC119",
+    "type": "All-Star Game RC",
+    "team": "Cleveland Guardians",
+    "value": 2.5
+  },
+  {
+    "player": "Sandy Koufax / Shohei Ohtani",
+    "set": "2026 Topps Chrome",
+    "number": "PTP-49",
+    "type": "Past to Present",
+    "team": "Los Angeles Dodgers",
+    "value": 4.5
+  },
+  {
+    "player": "Jacob Misiorowski",
+    "set": "2026 Topps Chrome",
+    "number": "USC15",
+    "type": "Base RC",
+    "team": "Milwaukee Brewers",
+    "value": 3.8
+  },
+  {
+    "player": "Jonathan Taylor",
+    "set": "2025 Topps Chrome",
+    "number": "130",
+    "type": "Refractor",
+    "team": "Indianapolis Colts",
+    "value": 1.75
+  },
+  {
+    "player": "Steve Garvey",
+    "set": "2026 Topps Chrome",
+    "number": "RVA-50",
+    "type": "Chrome Rivals",
+    "team": "Los Angeles Dodgers",
+    "value": 3.0
+  },
+  {
+    "player": "Kyle Harrison",
+    "set": "2026 Topps Chrome",
+    "number": "USC34",
+    "type": "Base",
+    "team": "Milwaukee Brewers",
+    "value": 2.0
+  },
+  {
+    "player": "Dylan Sampson",
+    "set": "2025 Topps Chrome",
+    "number": "308",
+    "type": "Base RC",
+    "team": "Cleveland Browns",
+    "value": 1.25
+  },
+  {
+    "player": "Ozzie Albies",
+    "set": "2026 Topps Chrome",
+    "number": "USC98",
+    "type": "All-Star Game",
+    "team": "Atlanta Braves",
+    "value": 2.25
+  },
+  {
+    "player": "Ronald Acu\u00f1a Jr.",
+    "set": "2026 Topps Chrome",
+    "number": "AA-20",
+    "type": "Autumn Ascent",
+    "team": "Atlanta Braves",
+    "value": 5.0
+  },
+  {
+    "player": "Samuel Basallo",
+    "set": "2026 Topps Chrome",
+    "number": "USC161",
+    "type": "Base RC",
+    "team": "Baltimore Orioles",
+    "value": 2.0
+  },
+  {
+    "player": "Junior Caminero",
+    "set": "2026 Topps Chrome",
+    "number": "WC-27",
+    "type": "Wrecking Crew",
+    "team": "Tampa Bay Rays",
+    "value": 2.75
+  },
+  {
+    "player": "Freddy Peralta",
+    "set": "2026 Topps Chrome",
+    "number": "USC76",
+    "type": "Base",
+    "team": "Tampa Bay Rays",
+    "value": 1.75
+  },
+  {
+    "player": "Daniel Susac",
+    "set": "2026 Topps Chrome",
+    "number": "USC57",
+    "type": "Base RC",
+    "team": "San Francisco Giants",
+    "value": 1.5
+  },
+  {
+    "player": "Tanner Murray",
+    "set": "2026 Topps Chrome",
+    "number": "USC78",
+    "type": "Base RC",
+    "team": "Chicago White Sox",
+    "value": 1.5
+  },
+  {
+    "player": "Tristan Peters",
+    "set": "2026 Topps Chrome",
+    "number": "USC160",
+    "type": "Base RC",
+    "team": "Chicago White Sox",
+    "value": 1.5
+  },
+  {
+    "player": "CJ Abrams",
+    "set": "2026 Topps Chrome",
+    "number": "USC196",
+    "type": "All-Star Game",
+    "team": "Washington Nationals",
+    "value": 2.25
+  },
+  {
+    "player": "Trevor Martin",
+    "set": "2026 Topps Chrome",
+    "number": "USC72",
+    "type": "Base RC",
+    "team": "Tampa Bay Rays",
+    "value": 1.5
+  },
+  {
+    "player": "Gavin Sheets",
+    "set": "2026 Topps Chrome",
+    "number": "USC142",
+    "type": "Base",
+    "team": "San Diego Padres",
+    "value": 1.75
+  },
+  {
+    "player": "Munetaka Murakami",
+    "set": "2026 Topps Chrome",
+    "number": "WC-26",
+    "type": "Wrecking Crew",
+    "team": "Chicago White Sox",
+    "value": 2.5
+  },
+  {
+    "player": "Brian Fitzpatrick",
+    "set": "2026 Topps Chrome",
+    "number": "USC52",
+    "type": "Base RC",
+    "team": "Milwaukee Brewers",
+    "value": 1.75
+  },
+  {
+    "player": "Elmer Rodr\u00edguez",
+    "set": "2026 Topps Chrome",
+    "number": "USC129",
+    "type": "Base RC",
+    "team": "New York Yankees",
+    "value": 2.25
+  },
+  {
+    "player": "Jacob Latz",
+    "set": "2026 Topps Chrome",
+    "number": "USC92",
+    "type": "All-Star Refractor",
+    "team": "Texas Rangers",
+    "value": 2.25
+  },
+  {
+    "player": "Felix Reyes",
+    "set": "2026 Topps Chrome",
+    "number": "USC70",
+    "type": "Refractor RC",
+    "team": "Philadelphia Phillies",
+    "value": 1.8
+  },
+  {
+    "player": "Bobby Witt Jr.",
+    "set": "2026 Topps Chrome",
+    "number": "USC125",
+    "type": "All-Star Refractor",
+    "team": "Kansas City Royals",
+    "value": 5.5
+  },
+  {
+    "player": "Aaron Judge",
+    "set": "2026 Topps Chrome",
+    "number": "USC137",
+    "type": "All-Star Refractor",
+    "team": "New York Yankees",
+    "value": 6.0
+  },
+  {
+    "player": "Mike Trout",
+    "set": "2026 Topps Chrome",
+    "number": "USC73",
+    "type": "All-Star Refractor",
+    "team": "Los Angeles Angels",
+    "value": 7.0
+  },
+  {
+    "player": "Vladimir Guerrero Jr.",
+    "set": "2026 Topps Chrome",
+    "number": "WC-54",
+    "type": "Wrecking Crew",
+    "team": "Toronto Blue Jays",
+    "value": 4.5
+  },
+  {
+    "player": "Kazuma Okamoto",
+    "set": "2026 Topps Chrome",
+    "number": "DI-27",
+    "type": "Diamond Insert RC",
+    "team": "Toronto Blue Jays",
+    "value": 3.0
+  },
+  {
+    "player": "Tony Gwynn",
+    "set": "2026 Topps Chrome",
+    "number": "RVA-45",
+    "type": "Chrome Rivals",
+    "team": "San Diego Padres",
+    "value": 2.5
+  },
+  {
+    "player": "Troy Johnston",
+    "set": "2026 Topps Chrome",
+    "number": "USC167",
+    "type": "Refractor RC",
+    "team": "Colorado Rockies",
+    "value": 1.7
+  },
+  {
+    "player": "Tony Gwynn / Fernando Tatis Jr.",
+    "set": "2026 Topps Chrome",
+    "number": "PTP-33",
+    "type": "Past to Present",
+    "team": "San Diego Padres",
+    "value": 3.25
+  },
+  {
+    "player": "Jazz Chisholm Jr.",
+    "set": "2026 Topps Chrome",
+    "number": "WC-46",
+    "type": "Wrecking Crew",
+    "team": "New York Yankees",
+    "value": 3.5
+  },
+  {
+    "player": "Alex Bregman",
+    "set": "2026 Topps Chrome",
+    "number": "AA-29",
+    "type": "Autumn Ascension",
+    "team": "Chicago Cubs",
+    "value": 3.0
+  },
+  {
+    "player": "Raheem Mostert",
+    "set": "2025 Topps Chrome",
+    "number": "182",
+    "type": "Base",
+    "team": "Las Vegas Raiders",
+    "value": 1.5
+  },
+  {
+    "player": "Jos\u00e9 Caballero",
+    "set": "2026 Topps Chrome",
+    "number": "USC175",
+    "type": "Base",
+    "team": "New York Yankees",
+    "value": 1.75
+  },
+  {
+    "player": "Michael Harris II",
+    "set": "2026 Topps Chrome",
+    "number": "USC74",
+    "type": "Base",
+    "team": "Atlanta Braves",
+    "value": 2.5
+  },
+  {
+    "player": "Aaron Nola",
+    "set": "2026 Topps Chrome",
+    "number": "USC89",
+    "type": "Base",
+    "team": "Philadelphia Phillies",
+    "value": 2.0
+  },
+  {
+    "player": "Gavin Sheets",
+    "set": "2026 Topps Chrome",
+    "number": "USC142",
+    "type": "Base",
+    "team": "San Diego Padres",
+    "value": 1.6
+  },
+  {
+    "player": "Chris Sale",
+    "set": "2026 Topps Chrome",
+    "number": "USC188",
+    "type": "All-Star",
+    "team": "Atlanta Braves",
+    "value": 2.75
+  },
+  {
+    "player": "Evan Carter",
+    "set": "2026 Topps Chrome",
+    "number": "USC22",
+    "type": "Base",
+    "team": "Texas Rangers",
+    "value": 2.25
+  },
+  {
+    "player": "Juan Soto",
+    "set": "2026 Topps Chrome",
+    "number": "USC14",
+    "type": "All-Star",
+    "team": "New York Mets",
+    "value": 5.0
+  },
+  {
+    "player": "Jordan Walker",
+    "set": "2026 Topps Chrome",
+    "number": "USC113",
+    "type": "All-Star Refractor",
+    "team": "St. Louis Cardinals",
+    "value": 2.5
+  },
+  {
+    "player": "Randy Arozarena",
+    "set": "2026 Topps Chrome",
+    "number": "USC166",
+    "type": "All-Star",
+    "team": "Seattle Mariners",
+    "value": 2.25
+  },
+  {
+    "player": "Miguel Vargas",
+    "set": "2026 Topps Chrome",
+    "number": "USC65",
+    "type": "All-Star",
+    "team": "Chicago White Sox",
+    "value": 1.75
+  },
+  {
+    "player": "Yoshinobu Yamamoto",
+    "set": "2026 Topps Chrome",
+    "number": "USC6",
+    "type": "All-Star",
+    "team": "Los Angeles Dodgers",
+    "value": 4.0
+  },
+  {
+    "player": "Zay Flowers",
+    "set": "2025 Topps Chrome",
+    "number": "22",
+    "type": "Base",
+    "team": "Baltimore Ravens",
+    "value": 1.8
+  },
+  {
+    "player": "Zach Charbonnet",
+    "set": "2025 Topps Chrome",
+    "number": "279",
+    "type": "Base",
+    "team": "Seattle Seahawks",
+    "value": 1.5
+  },
+  {
+    "player": "Kyle Teel",
+    "set": "2026 Topps Chrome",
+    "number": "USC144",
+    "type": "Base RC",
+    "team": "Chicago White Sox",
+    "value": 2.0
+  },
+  {
+    "player": "Cole Young",
+    "set": "2026 Topps Chrome",
+    "number": "USC192",
+    "type": "Base RC",
+    "team": "Seattle Mariners",
+    "value": 1.9
+  },
+  {
+    "player": "Justin Crawford",
+    "set": "2026 Topps Chrome",
+    "number": "USC7",
+    "type": "Base RC",
+    "team": "Philadelphia Phillies",
+    "value": 2.25
+  },
+  {
+    "player": "Peyton Gray",
+    "set": "2026 Topps Chrome",
+    "number": "USC179",
+    "type": "Base RC",
+    "team": "Texas Rangers",
+    "value": 1.6
+  },
+  {
+    "player": "TJ Rumfield",
+    "set": "2026 Topps Chrome",
+    "number": "USC35",
+    "type": "Base RC",
+    "team": "Colorado Rockies",
+    "value": 1.7
+  },
+  {
+    "player": "Yohendrick Pi\u00f1ango",
+    "set": "2026 Topps Chrome",
+    "number": "USC105",
+    "type": "Base RC",
+    "team": "Toronto Blue Jays",
+    "value": 1.85
+  },
+  {
+    "player": "Gavin Collyer",
+    "set": "2026 Topps Chrome",
+    "number": "USC45",
+    "type": "Base RC",
+    "team": "Texas Rangers",
+    "value": 1.6
+  },
+  {
+    "player": "Cameron Foster",
+    "set": "2026 Topps Chrome",
+    "number": "USC168",
+    "type": "Base RC",
+    "team": "Baltimore Orioles",
+    "value": 1.75
+  },
+  {
+    "player": "Riley Martin",
+    "set": "2026 Topps Chrome",
+    "number": "USC138",
+    "type": "Base RC",
+    "team": "Chicago Cubs",
+    "value": 1.65
+  },
+  {
+    "player": "Jeferson Quero",
+    "set": "2026 Topps Chrome",
+    "number": "USC187",
+    "type": "Base RC",
+    "team": "Milwaukee Brewers",
+    "value": 2.0
+  },
+  {
+    "player": "Brock Purdy",
+    "set": "2022 Select",
+    "number": "213",
+    "type": "Club Level / Triumph PSA 10",
+    "team": "San Francisco 49ers",
+    "value": 185.0
+  },
+  {
+    "player": "Trevor Lawrence",
+    "set": "2021 Select",
+    "number": "143",
+    "type": "D/C Red/Blue Prizm PSA 10",
+    "team": "Jacksonville Jaguars",
+    "value": 50.0
+  },
+  {
+    "player": "Marcus Brown",
+    "set": "2026 Aura",
+    "number": "BAS-MB",
+    "type": "Autograph /49",
+    "team": "Prospect",
+    "value": 20.0
+  },
+  {
+    "player": "Bo Nix",
+    "set": "2024 Signature Class",
+    "number": "100",
+    "type": "Indigo /110 PSA 8",
+    "team": "Denver Broncos",
+    "value": 30.0
+  },
+  {
+    "player": "Spencer Rattler",
+    "set": "2024 Prizm",
+    "number": "388",
+    "type": "Blue Wave PSA 10",
+    "team": "New Orleans Saints",
+    "value": 42.0
+  },
+  {
+    "player": "Caleb Williams",
+    "set": "2024 Prizm",
+    "number": "1",
+    "type": "Rookie Variation-No Huddle PSA 9",
+    "team": "Chicago Bears",
+    "value": 150.0
+  },
+  {
+    "player": "Dylan Harper",
+    "set": "Chrome (Bowman/Topps)",
+    "number": "2",
+    "type": "Base RC",
+    "team": "San Antonio Spurs",
+    "value": 12.0
+  },
+  {
+    "player": "Skyler Bell",
+    "set": "Topps Certified Autograph",
+    "number": "\u2014",
+    "type": "Auto RC 35th Anniv",
+    "team": "Buffalo Bills",
+    "value": 15.0
+  },
+  {
+    "player": "Aaron Judge",
+    "set": "2017 Topps Fire",
+    "number": "62",
+    "type": "Gold Minted BGS 9",
+    "team": "New York Yankees",
+    "value": 125.0
+  },
+  {
+    "player": "Aaron Judge",
+    "set": "2017 Topps Chrome",
+    "number": "67",
+    "type": "Base BGS 8.5",
+    "team": "New York Yankees",
+    "value": 120.0
+  },
+  {
+    "player": "Evan Carter",
+    "set": "Topps Certified Autograph",
+    "number": "\u2014",
+    "type": "Auto",
+    "team": "Texas Rangers",
+    "value": 18.0
+  },
+  {
+    "player": "C.J. Stroud",
+    "set": "2023 Donruss Optic",
+    "number": "244",
+    "type": "Pink PSA 10",
+    "team": "Houston Texans",
+    "value": 52.0
+  },
+  {
+    "player": "Christian Kirk",
+    "set": "2023 Prizm",
+    "number": "134",
+    "type": "Purple Power PSA 10",
+    "team": "Jacksonville Jaguars",
+    "value": 18.0
+  },
+  {
+    "player": "Kyle Tucker",
+    "set": "2019 Bowman",
+    "number": "94",
+    "type": "Base (MBA encased)",
+    "team": "Houston Astros",
+    "value": 8.0
+  },
+  {
+    "player": "Aaron Judge",
+    "set": "2017 Topps Archives",
+    "number": "62",
+    "type": "RC Wood-Border",
+    "team": "New York Yankees",
+    "value": 150.0
+  },
+  {
+    "player": "Jayden Daniels",
+    "set": "2024 Select",
+    "number": "112",
+    "type": "Die-Cut Silver Prizm PSA 9",
+    "team": "Washington Commanders",
+    "value": 20.0
+  },
+  {
+    "player": "Michael Penix Jr.",
+    "set": "2024 Donruss Optic",
+    "number": "279",
+    "type": "Blue Hyper PSA 9",
+    "team": "Atlanta Falcons",
+    "value": 15.0
+  },
+  {
+    "player": "Marvin Harrison Jr.",
+    "set": "2024 Mosaic",
+    "number": "304",
+    "type": "Reactive Yellow PSA 10",
+    "team": "Arizona Cardinals",
+    "value": 32.0
+  },
+  {
+    "player": "Cam Ward",
+    "set": "2025 Prizm",
+    "number": "4",
+    "type": "Prizmatic CGC 10",
+    "team": "Tennessee Titans",
+    "value": 20.0
+  },
+  {
+    "player": "Odell Beckham Jr.",
+    "set": "2014 Bowman Chrome",
+    "number": "190",
+    "type": "Facing Side PSA 9",
+    "team": "New York Giants",
+    "value": 18.0
+  },
+  {
+    "player": "Charlie Blackmon",
+    "set": "Bowman",
+    "number": "\u2014",
+    "type": "Base RC",
+    "team": "Colorado Rockies",
+    "value": 5.0
+  }
+]
